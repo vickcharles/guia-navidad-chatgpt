@@ -1,0 +1,690 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>100 códigos de ChatGPT para Navidad</title>
+<meta name="description" content="100 códigos secretos de ChatGPT para tus fotos de Navidad, con el prompt para copiar: bola de nieve, elfo, tarjeta navideña, pijamas, Santa Cam y 95 más. Por @vickcreador.">
+<meta property="og:title" content="100 códigos secretos de ChatGPT para Navidad · Guía de @vickcreador">
+<meta property="og:description" content="Sube tu foto, pega el prompt y listo. 80 para tus fotos y 20 para tu negocio.">
+<meta property="og:image" content="https://vickcharles.github.io/guia-navidad-chatgpt/og.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<style>html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}</style>
+
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Una sola columna para leer en el móvil desde un DM: cabecera del creador, cómo se añade un conector,
+   las cinco fichas numeradas como en el reel y, al final, el prompt prometido con su botón de copiar. */
+:root {
+  --bg: #F6F7F9;        /* papel frío, casi blanco */
+  --card: #FFFFFF;
+  --ink: #15171C;
+  --soft: #5B6170;      /* texto secundario con un punto azulado */
+  --line: #E2E5EB;
+  --accent: #E4572E;    /* naranja de los resaltes de los reels */
+  --accent-ink: #FFFFFF;
+  --chip: #FFF1EC;
+  --code: #EEF0F4;
+  --display: "Bricolage Grotesque", "Avenir Next", "Segoe UI", sans-serif;
+  --body: "Inter", -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #101216; --card: #181B21; --ink: #ECEEF2; --soft: #A2A8B6; --line: #2A2E37;
+    --accent: #FF7A50; --accent-ink: #15171C; --chip: #2B1C17; --code: #22262E; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #101216; --card: #181B21; --ink: #ECEEF2; --soft: #A2A8B6; --line: #2A2E37;
+  --accent: #FF7A50; --accent-ink: #15171C; --chip: #2B1C17; --code: #22262E; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 400 16px/1.55 var(--body);
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 20px 48px; }
+main { max-width: 620px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px; }
+h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0; }
+p { margin: 0; }
+.creador { display: flex; align-items: center; gap: 12px; }
+.creador img { width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--accent); }
+.creador b { display: block; font-weight: 600; }
+.creador small { color: var(--soft); font-size: 13px; }
+.portada { display: flex; flex-direction: column; gap: 14px; }
+.portada h1 { font-size: clamp(34px, 9vw, 48px); line-height: 1.02; font-weight: 800; letter-spacing: -.02em; }
+.portada h1 em { font-style: normal; color: var(--accent); }
+.portada p { color: var(--soft); font-size: 17px; max-width: 34em; }
+.indice { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+.indice a { display: flex; flex-direction: column; align-items: center; gap: 6px; text-decoration: none; color: var(--ink);
+  font-size: 12px; font-weight: 600; padding: 10px 4px; border-radius: 14px; background: var(--card); border: 1px solid var(--line); }
+.indice img { width: 32px; height: 32px; border-radius: 8px; }
+.indice a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.bloque { display: flex; flex-direction: column; gap: 14px; }
+.etiqueta { font: 600 12px/1 var(--body); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.bloque > h2 { font-size: 26px; font-weight: 800; letter-spacing: -.01em; }
+.formas { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; }
+.forma { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 16px 18px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.forma h3 { font-size: 18px; }
+.forma small { color: var(--soft); font-size: 13px; }
+ol.pasos { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 4px; }
+.ruta { font-weight: 600; }
+.aviso { background: var(--chip); border-radius: 14px; padding: 12px 14px; font-size: 15px; }
+.ficha { background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 20px; display: flex; flex-direction: column; gap: 14px; scroll-margin-top: 16px; }
+.ficha header { display: flex; align-items: center; gap: 14px; }
+.ficha header img { width: 52px; height: 52px; border-radius: 12px; flex: none; }
+.num { font: 800 15px/1 var(--display); color: var(--accent); }
+.ficha h3 { font-size: 24px; font-weight: 800; line-height: 1.1; }
+.ficha .que { font-size: 17px; }
+.ficha .para { color: var(--soft); }
+.dato { display: flex; flex-direction: column; gap: 6px; }
+.dato > span { font: 600 12px/1 var(--body); letter-spacing: .1em; text-transform: uppercase; color: var(--soft); }
+.chip { display: inline-block; font: 600 12px/1 var(--body); padding: 6px 10px; border-radius: 99px; background: var(--chip); color: var(--accent); align-self: flex-start; }
+.copiable { display: flex; align-items: stretch; gap: 8px; min-width: 0; }
+.copiable code, .copiable pre { flex: 1; min-width: 0; margin: 0; background: var(--code); border-radius: 12px; padding: 12px 14px;
+  font: 500 14px/1.5 var(--mono); overflow-x: auto; white-space: pre; user-select: all; -webkit-user-select: all; }
+.copiable code { white-space: pre-wrap; word-break: break-all; }
+.copiable.columna pre { font-size: 13px; }
+.copiable.texto pre { white-space: pre-wrap; font: 400 15px/1.55 var(--body); user-select: text; -webkit-user-select: text; }
+.copiable.columna { flex-direction: column; }
+button.copiar { flex: none; border: 0; border-radius: 12px; padding: 0 16px; min-height: 44px; background: var(--accent); color: var(--accent-ink);
+  font: 600 14px/1 var(--body); cursor: pointer; }
+.copiable.columna button.copiar { align-self: flex-start; }
+button.copiar.ok { background: var(--ink); color: var(--bg); }
+.requisito { font-size: 15px; color: var(--soft); border-top: 1px solid var(--line); padding-top: 12px; }
+.requisito b { color: var(--ink); }
+.ideas { display: flex; flex-direction: column; gap: 10px; }
+.idea { display: grid; grid-template-columns: 30px minmax(0, 1fr) auto; gap: 10px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 10px 10px 10px 12px; }
+.idea img { width: 30px; height: 30px; border-radius: 8px; }
+.idea p { font-size: 15px; }
+.idea button.copiar { min-height: 38px; padding: 0 12px; font-size: 13px; }
+.cierre { display: flex; flex-direction: column; gap: 10px; color: var(--soft); font-size: 14px; border-top: 1px solid var(--line); padding-top: 18px; }
+.cierre b { color: var(--ink); }
+@media (prefers-reduced-motion: no-preference) { button.copiar { transition: background .2s; } }
+
+/* Guía Claude Apps: pasos numerados, niveles de permisos y notas */
+.ficha header .paso { flex: none; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--accent); color: var(--accent-ink); font: 800 19px/1 var(--display); }
+.notas { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; color: var(--soft); font-size: 15px; }
+.notas b { color: var(--ink); }
+.notas a, .cierre a { color: var(--accent); }
+.niveles { display: flex; flex-direction: column; gap: 10px; }
+.nivel { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.idea .num { justify-self: center; }
+</style>
+<style>
+.indice { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.indice img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 10px; }
+.antesdespues { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
+.antesdespues figure { margin: 0; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.antesdespues img { width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 14px; background: var(--code); }
+.antesdespues figcaption { font-size: 13px; color: var(--soft); }
+.antesdespues figcaption code { font: 500 12px/1 var(--mono); color: var(--ink); }
+details { border-top: 1px solid var(--line); padding-top: 12px; display: flex; flex-direction: column; gap: 10px; }
+details summary { cursor: pointer; font-weight: 600; color: var(--accent); min-height: 44px; display: flex; align-items: center; }
+details[open] summary { margin-bottom: 10px; }
+details .para { margin-top: 8px; font-size: 14px; }
+.copiable.columna pre { white-space: pre-wrap; word-break: break-word; }
+main > * { min-width: 0; }
+.ficha, .bloque { min-width: 0; }
+</style>
+<style>
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chips a { text-decoration: none; color: var(--ink); font: 600 13px/1 var(--body); padding: 9px 12px; border-radius: 99px;
+  background: var(--card); border: 1px solid var(--line); min-height: 36px; display: inline-flex; align-items: center; }
+.buscar { width: 100%; font: 400 16px/1 var(--body); padding: 13px 14px; border-radius: 14px; border: 1px solid var(--line);
+  background: var(--card); color: var(--ink); }
+.codigos { display: flex; flex-direction: column; gap: 10px; }
+.cod { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.cod .cab { display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 10px; align-items: start; }
+.cod .n { font: 800 15px/1.5 var(--display); color: var(--accent); }
+.cod h3 { font-size: 18px; font-weight: 800; }
+.cod p { color: var(--soft); font-size: 15px; }
+.cod details { border-top: 0; padding-top: 0; margin-left: 40px; display: block; }
+.cod details[open] summary { margin-bottom: 8px; }
+.cod details summary { min-height: 36px; font-size: 14px; }
+.intro { color: var(--soft); }
+.vacio { color: var(--soft); display: none; }
+</style>
+</head>
+<body>
+<main>
+  <div class="creador">
+    <img src="data:image/jpeg;base64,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" alt="@vickcreador" width="44" height="44">
+    <div><b>@vickcreador</b><small>La guía del reel «5 códigos secretos de ChatGPT para Navidad»</small></div>
+  </div>
+
+  <section class="portada">
+    <h1>100 códigos secretos de ChatGPT para <em>Navidad</em></h1>
+    <p>Sube una foto, pega el prompt del código y ChatGPT te devuelve la imagen. Aquí tienes los 5 del vídeo y 95 más: 75 para tus fotos y 20 para tu negocio.</p>
+  </section>
+
+  <section class="bloque">
+    <span class="etiqueta">Cómo se usan</span>
+    <h2>En 3 pasos</h2>
+    <ol class="pasos">
+      <li>Abre ChatGPT y sube tu foto con el <b>+</b>.</li>
+      <li>Busca el código aquí, pulsa <b>Copiar prompt</b>, pégalo en el chat y envía.</li>
+      <li>Si el prompt tiene algo entre <b>[corchetes]</b>, cámbialo por lo tuyo (tu apellido, tu negocio…).</li>
+    </ol>
+    <p class="aviso">Los prompts van en inglés, tal cual se compartieron: así funcionan mejor. ChatGPT te responde igual en español.</p>
+  </section>
+
+  <nav class="chips" aria-label="Secciones"><a href="#video">Los 5 del vídeo</a><a href="#negocio">Negocio</a><a href="#s0">En familia</a><a href="#s1">Niños y bebés</a><a href="#s2">Mascotas</a><a href="#s3">En pareja y con amigos</a><a href="#s4">Santa y el Polo Norte</a><a href="#s5">Nieve e invierno</a><a href="#s6">Para reírse</a><a href="#s7">Estilos de arte</a><a href="#s8">Retro</a><a href="#s9">Para tu casa</a></nav>
+  <input class="buscar" type="search" placeholder="Busca un código: perro, tarjeta, café…" aria-label="Buscar un código">
+  <p class="vacio">No hay ningún código con esa palabra.</p>
+
+  <section class="bloque" id="video">
+    <span class="etiqueta">Los 5 del vídeo</span>
+    <h2>Los que viste en el reel</h2>
+  <article class="ficha" id="bolanieve">
+    <header><span class="paso">1</span><div><span class="num">Código 1</span><h3>/bolanieve</h3></div></header>
+    <p class="que">Apareces dentro de una bola de nieve, con copos cayendo a tu alrededor.</p>
+    <div class="antesdespues">
+      <figure><img src="img/bolanieve_antes.jpg" alt="Foto original" loading="lazy" width="720"><figcaption>Antes</figcaption></figure>
+      <figure><img src="img/bolanieve.jpg" alt="Resultado de /bolanieve" loading="lazy" width="720"><figcaption>Después · <code>/bolanieve</code></figcaption></figure>
+    </div>
+    <div class="dato"><span>Prompt · pégalo junto a tu foto</span><div class="copiable columna"><pre>Put this whole family inside a snow globe. A large glass snow globe on a dark carved wooden base sits on a wooden table in a cozy living room at night, with warm blurred Christmas tree lights in the background. Inside the glass, the same people from the photo stand together on a little snowy hill with tiny pine trees and a small cottage, as small, lifelike figures with exactly the same faces, hair, clothes and smiles as in the photo. White snowflakes swirl around them inside the globe. Realistic curved glass with soft reflections and highlights, photographic and sharp, the globe filling most of the frame, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></div>
+  </article>
+  <article class="ficha" id="elfo">
+    <header><span class="paso">2</span><div><span class="num">Código 2</span><h3>/elfo</h3></div></header>
+    <p class="que">Te convierte en un elfo del taller de Santa, con gorro, orejas puntiagudas y tu misma sonrisa.</p>
+    <div class="antesdespues">
+      <figure><img src="img/elfo_antes.jpg" alt="Foto original" loading="lazy" width="720"><figcaption>Antes</figcaption></figure>
+      <figure><img src="img/elfo.jpg" alt="Resultado de /elfo" loading="lazy" width="720"><figcaption>Después · <code>/elfo</code></figcaption></figure>
+    </div>
+    <div class="dato"><span>Prompt · pégalo junto a tu foto</span><div class="copiable columna"><pre>Turn the person in this photo into one of Santa&#x27;s elves. Keep their face exactly the same, unmistakably the same person: the same face shape, jaw, nose, eyes and eye color, eyebrows, lips, skin texture and any facial hair, the same hair coming out from under the hat, the same expression and head angle. They wear a classic Santa&#x27;s elf outfit: a green felt tunic with a jagged red-and-white collar and gold buttons, a pointed red-and-green elf hat with a small gold bell, and small pointed elf ears. Same selfie framing and angle as the photo, but they&#x27;re now in Santa&#x27;s workshop at the North Pole: wooden shelves of handmade toys, wrapped presents, a workbench and warm fairy lights softly blurred behind them. A real photo, natural skin, not a cartoon, not airbrushed, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></div>
+  </article>
+  <article class="ficha" id="tarjetanavidena">
+    <header><span class="paso">3</span><div><span class="num">Código 3</span><h3>/tarjetanavideña</h3></div></header>
+    <p class="que">Convierte una foto de tu familia en una tarjeta de Navidad con tu apellido, lista para imprimir.</p>
+    <div class="antesdespues">
+      <figure><img src="img/tarjetanavidena_antes.jpg" alt="Foto original" loading="lazy" width="720"><figcaption>Antes</figcaption></figure>
+      <figure><img src="img/tarjetanavidena.jpg" alt="Resultado de /tarjetanavideña" loading="lazy" width="720"><figcaption>Después · <code>/tarjetanavideña</code></figcaption></figure>
+    </div>
+    <div class="dato"><span>Prompt · pégalo junto a tu foto</span><div class="copiable columna"><pre>Turn this family photo into a real Christmas card, ready to print, vertical. Keep the photo itself exactly as it is: the same people, faces, hair, clothes, smiles and poses, the same background behind them, not redrawn. Place it as the main picture of a classic premium holiday photo card that fills the whole image, flat and front-on like a print file: a deep evergreen background with a thin gold foil border, delicate gold holly sprigs and a few small gold snowflakes in the corners. Across the top, &#x27;Merry Christmas&#x27; in large, elegant white hand-lettered script. Under the photo, &#x27;FAMILIA GARCÍA&#x27; in large white capital serif letters, and &#x27;2026&#x27; small beneath it. Perfectly spelled, crisp text, nothing else written on it.</pre><button class="copiar" type="button">Copiar prompt</button></div></div>
+  </article>
+  <article class="ficha" id="pijamas">
+    <header><span class="paso">4</span><div><span class="num">Código 4</span><h3>/pijamas</h3></div></header>
+    <p class="que">Toda la familia con pijamas de cuadros a juego, posando en la escalera junto al árbol.</p>
+    <div class="antesdespues">
+      <figure><img src="img/pijamas_antes.jpg" alt="Foto original" loading="lazy" width="720"><figcaption>Antes</figcaption></figure>
+      <figure><img src="img/pijamas.jpg" alt="Resultado de /pijamas" loading="lazy" width="720"><figcaption>Después · <code>/pijamas</code></figcaption></figure>
+    </div>
+    <div class="dato"><span>Prompt · pégalo junto a tu foto</span><div class="copiable columna"><pre>Put everyone in this photo in matching red-and-green plaid Christmas pajamas, sitting together on a staircase wrapped in pine garland and warm white lights, a decorated tree glowing at the bottom of the stairs. Keep every face, hairstyle and smile exactly the same. A real, bright family photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></div>
+  </article>
+  <article class="ficha" id="santacam">
+    <header><span class="paso">5</span><div><span class="num">Código 5</span><h3>/santacam</h3></div></header>
+    <p class="que">Subes una foto de tu sala y parece que la cámara de seguridad pilló a Santa dejando los regalos.</p>
+    <div class="antesdespues">
+      <figure><img src="img/santacam_antes.jpg" alt="Foto original" loading="lazy" width="720"><figcaption>Antes</figcaption></figure>
+      <figure><img src="img/santacam.jpg" alt="Resultado de /santacam" loading="lazy" width="720"><figcaption>Después · <code>/santacam</code></figcaption></figure>
+    </div>
+    <div class="dato"><span>Prompt · pégalo junto a tu foto</span><div class="copiable columna"><pre>Make it look like this home&#x27;s security camera caught Santa putting presents under the tree. The exact same room, with the same furniture, decorations and everything in the same places (if there&#x27;s no Christmas tree, add a decorated one where it fits best), but now late at night with the lamps off and only the Christmas tree lights on, seen from a home security camera mounted high in the corner of the ceiling: a wide, slightly fisheye angle looking down at the tree, a little grainy and soft with slight color noise like real home security footage. Santa Claus in his red suit with white fur trim, a black belt and a full white beard kneels beside the tree, placing a wrapped present under it, a big sack of presents next to him and a few new presents already under the tree, caught mid-motion with slight motion blur. The camera&#x27;s white on-screen text: &#x27;LIVING ROOM CAM&#x27; at the top left and &#x27;12/24/2026 11:47:32 PM&#x27; at the top right in a plain monospace font, with a small red dot beside it. Vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></div>
+  </article>
+  </section>
+
+  <section class="bloque" id="negocio">
+    <span class="etiqueta">20 códigos</span>
+    <h2>Para tu negocio</h2><p class="intro">Fotos de producto, anuncios y detalles navideños para cafeterías, pastelerías, tiendas y marcas.</p>
+    <div class="codigos">
+    <article class="cod" data-q="/anuncionavideño tu bebida como anuncio navideño de cafetería. /drinkad">
+      <div class="cab"><span class="n">6</span><div><h3>/anuncionavideño</h3><p>Tu bebida como anuncio navideño de cafetería.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Turn this photo of my drink into a holiday cafe ad: the same drink in a festive red cup with whipped cream and crushed peppermint, steam rising, snow falling outside a window, with the headline &#x27;Holiday Menu Is Here&#x27; in clean lettering. A real, glossy ad photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/fotocomida tu comida navideña con estilo de revista. /foodstyle">
+      <div class="cab"><span class="n">7</span><div><h3>/fotocomida</h3><p>Tu comida navideña con estilo de revista.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Restyle this photo of my Christmas food like a food magazine shoot: the same dish, beautifully plated on a rustic table with soft window light, linen napkins, sprigs of rosemary, cranberries, candles and gold cutlery. Keep the food itself the same, just make it look its best. A real, sharp photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/tablaárbol tus aperitivos montados en forma de árbol de navidad. /treeboard">
+      <div class="cab"><span class="n">8</span><div><h3>/tablaárbol</h3><p>Tus aperitivos montados en forma de árbol de Navidad.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Arrange the food in this photo into a Christmas tree on a big wooden board: the same foods laid out in rows in a tree shape, rosemary sprigs as branches, a star cut from cheese or fruit on top and a pretzel trunk. A real, styled food photo from above, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/regalogalletas tus galletas envueltas como regalo, listas para vender. /cookiegift">
+      <div class="cab"><span class="n">9</span><div><h3>/regalogalletas</h3><p>Tus galletas envueltas como regalo, listas para vender.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Turn the cookies in this photo into a beautiful gift: the same cookies stacked in a clear box with red tissue paper, tied with a red-and-white twine bow and a handwritten kraft tag that says &#x27;Baked with love&#x27;, on a table with pine and lights. A real product photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/arteenlatte una cara dibujada en la espuma del café. /latteart">
+      <div class="cab"><span class="n">10</span><div><h3>/arteenlatte</h3><p>Una cara dibujada en la espuma del café.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Make a cappuccino in a red Christmas mug with the face from this photo drawn in the milk foam as latte art, recognizable, with a little foam Santa hat on top, on a wooden cafe counter with a candy cane and a gingerbread cookie on the saucer. A real close-up photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/tartaconfoto una foto impresa en una tarta navideña. /cakeprint">
+      <div class="cab"><span class="n">11</span><div><h3>/tartaconfoto</h3><p>Una foto impresa en una tarta navideña.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Show this photo printed on top of a Christmas sheet cake as an edible print, framed with piped white frosting, red and green sprinkles and icing holly, &#x27;Merry Christmas&#x27; piped in red, on a cake stand at a party. Keep the photo clear. A real food photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/receta tu receta escrita a mano convertida en tarjeta para imprimir. /recipecard">
+      <div class="cab"><span class="n">12</span><div><h3>/receta</h3><p>Tu receta escrita a mano convertida en tarjeta para imprimir.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Turn this photo of a handwritten recipe into a beautiful printable Christmas recipe card: the same recipe word for word, neatly typeset with the title at the top, the ingredients on the left and the steps on the right, a holly border and &#x27;From [NAME]&#x27;s Kitchen&#x27; at the bottom. Flat, ready to print, horizontal.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/recetario la portada de tu propio libro de recetas navideñas. /cookbookcover">
+      <div class="cab"><span class="n">13</span><div><h3>/recetario</h3><p>La portada de tu propio libro de recetas navideñas.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Make a Christmas cookbook cover starring the person in this photo, face exactly the same, smiling in a cozy kitchen with a tray of cookies, with the title &#x27;[NAME]&#x27;s Christmas Kitchen&#x27; and &#x27;Family Recipes&#x27; in warm lettering at the top. A real photo cover, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/chocolate una tableta de chocolate con tu foto en el envoltorio. /chocolatebar">
+      <div class="cab"><span class="n">14</span><div><h3>/chocolate</h3><p>Una tableta de chocolate con tu foto en el envoltorio.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Make a custom chocolate bar with a Christmas wrapper featuring this photo, faces recognizable, &#x27;Merry Christmas from [NAME]&#x27; in gold and a red and gold pattern, the foil peeled back at one corner to show the chocolate. A real product photo on a festive table, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/etiquetavino una botella de vino con tu foto en la etiqueta. /winelabel">
+      <div class="cab"><span class="n">15</span><div><h3>/etiquetavino</h3><p>Una botella de vino con tu foto en la etiqueta.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Make a bottle of red wine with a custom Christmas label: a vintage-style illustration of the people in this photo, faces recognizable, with &#x27;Chateau [YOUR NAME]&#x27; and &#x27;Christmas Reserve 2026&#x27;, a red wax seal on the cork and a gold bow, on a table with pine and candles. A real product photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/taza tu foto en una taza navideña. /mug">
+      <div class="cab"><span class="n">16</span><div><h3>/taza</h3><p>Tu foto en una taza navideña.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Show this photo printed on a white ceramic Christmas mug with a red handle, hot cocoa and marshmallows inside, on a wooden table next to a candle and pine sprigs, &#x27;Merry Christmas&#x27; in red script under the photo. Keep the faces in the photo clear. A real product photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/bola tu foto en una bola de cristal para el árbol. /ornament">
+      <div class="cab"><span class="n">17</span><div><h3>/bola</h3><p>Tu foto en una bola de cristal para el árbol.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Show this photo printed on a round glass Christmas ornament hanging on a decorated tree, with a gold cap and a red velvet ribbon, the photo curving naturally around the glass and &#x27;2026&#x27; in small gold script under it, tree lights glowing around it. Keep the faces in the photo clear. A real product photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/papelregalo papel de regalo estampado con tu foto. /wrappingpaper">
+      <div class="cab"><span class="n">18</span><div><h3>/papelregalo</h3><p>Papel de regalo estampado con tu foto.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Make Christmas wrapping paper covered in the face from this photo, repeated in a pattern with Santa hats, holly and snowflakes on a red background, then show a present wrapped in it under the tree. Keep the face exactly the same and recognizable. A real, funny product photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/calendario un calendario 2027 con tu foto. /calendar">
+      <div class="cab"><span class="n">19</span><div><h3>/calendario</h3><p>Un calendario 2027 con tu foto.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Turn this photo into the cover of a 2027 wall calendar hanging on a kitchen wall: the photo large on top, &#x27;2027&#x27; in clean bold type, January&#x27;s month grid underneath and a little holly in the corner. Keep the photo exactly the same. A real product photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/etiquetasregalo etiquetas de regalo con tu cara. /gifttags">
+      <div class="cab"><span class="n">20</span><div><h3>/etiquetasregalo</h3><p>Etiquetas de regalo con tu cara.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Make a sheet of 8 printable Christmas gift tags with the face from this photo, recognizable, on each one in a different little scene (in a Santa hat, with reindeer antlers, wrapped in a scarf, peeking out of a present), with &#x27;To:&#x27; and &#x27;From:&#x27; lines, rounded corners and a hole for ribbon. Flat, ready to print and cut out.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/gracias una tarjeta de agradecimiento por los regalos. /thankyoucard">
+      <div class="cab"><span class="n">21</span><div><h3>/gracias</h3><p>Una tarjeta de agradecimiento por los regalos.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Turn this photo into a Christmas thank-you card: the photo on the front, &#x27;Thank You&#x27; in elegant red script, small gold snowflakes and a short line at the bottom, &#x27;for making our Christmas so special&#x27;. A clean white card with a thin red border, flat and front-on, ready to print, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/invitación una invitación para tu fiesta de navidad. /partyinvite">
+      <div class="cab"><span class="n">22</span><div><h3>/invitación</h3><p>Una invitación para tu fiesta de Navidad.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Make a Christmas party invitation with this photo: &#x27;You&#x27;re Invited&#x27; in gold script across the top, the photo in the middle, then &#x27;Christmas Party at the [YOUR NAME]s&#x27;, [DATE], [TIME] and [ADDRESS] underneath, on a deep green background with gold holly. Perfectly spelled, flat and front-on, ready to send, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/mesanavideña te decora la mesa para la cena de navidad. /tablescape">
+      <div class="cab"><span class="n">23</span><div><h3>/mesanavideña</h3><p>Te decora la mesa para la cena de Navidad.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Set the table in this photo for Christmas dinner: a long garland runner with candles, white plates on gold chargers, green napkins with a sprig of rosemary, crystal glasses, little gold place cards and Christmas crackers at each seat. Keep the same room, table and camera angle. A real, elegant photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/decorar decora cualquier espacio para navidad: tu casa, tu tienda o tu local. /decorate">
+      <div class="cab"><span class="n">24</span><div><h3>/decorar</h3><p>Decora cualquier espacio para Navidad: tu casa, tu tienda o tu local.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Decorate this room for Christmas. Keep the same room, layout, furniture, windows and camera angle, but add a full, beautifully decorated tree, pine garland with warm lights, a wreath, stockings, candles, a plaid throw and a few wrapped presents, all in a style that suits the room. A real, magazine-worthy photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/oficina tu oficina gana el concurso de decoración navideña. /officecontest">
+      <div class="cab"><span class="n">25</span><div><h3>/oficina</h3><p>Tu oficina gana el concurso de decoración navideña.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Decorate the office, desk or cubicle in this photo to win the office Christmas decorating contest: garland and lights on everything, a mini tree, paper snowflakes on the window, ornaments hanging from the ceiling and the chair wrapped like a present. Keep the same space and camera angle. A real, fun photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article></div>
+  </section>
+  <section class="bloque" id="s0">
+    <span class="etiqueta">13 códigos</span>
+    <h2>En familia</h2>
+    <div class="codigos">
+    <article class="cod" data-q="/mañanadenavidad una mañana de navidad abriendo regalos, natural y espontánea. /christmasmorning">
+      <div class="cab"><span class="n">26</span><div><h3>/mañanadenavidad</h3><p>Una mañana de Navidad abriendo regalos, natural y espontánea.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Turn this into a candid Christmas morning photo: the same people, with exactly the same faces, sitting on the living room floor by the tree, laughing as they tear open presents, wrapping paper and ribbons flying, mugs of cocoa nearby, soft morning light through the window. A real, unposed family snapshot, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/granjadeárboles eligiendo el árbol en una granja nevada. /treefarm">
+      <div class="cab"><span class="n">27</span><div><h3>/granjadeárboles</h3><p>Eligiendo el árbol en una granja nevada.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Put this family at a snowy Christmas tree farm, standing proudly next to the fir tree they just cut down, one of them holding a hand saw, rows of evergreens and a red barn behind them, light snow falling. Same faces, hair and smiles as the photo, everyone in winter coats and hats. A real photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/chimenea un retrato acogedor junto al fuego. /fireplace">
+      <div class="cab"><span class="n">28</span><div><h3>/chimenea</h3><p>Un retrato acogedor junto al fuego.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Turn this into a cozy Christmas portrait: the same people, with exactly the same faces and expressions, sitting close together on a sofa in front of a crackling stone fireplace, stockings on the mantel, garland and candles, warm firelight on their faces, everyone in soft knit sweaters. A real, warm photo with a softly blurred background, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/retratoestudio un retrato de estudio profesional sobre terciopelo rojo. /holidayportrait">
+      <div class="cab"><span class="n">29</span><div><h3>/retratoestudio</h3><p>Un retrato de estudio profesional sobre terciopelo rojo.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Turn this into a professional Christmas studio portrait of the same people, with exactly the same faces and smiles, posed together in front of a deep red velvet backdrop with soft gold bokeh lights, everyone dressed in elegant dark green, cream and burgundy. Soft studio lighting, sharp focus, like a session with a portrait photographer. Vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/trineo un paseo en trineo de caballos por la nieve. /sleighride">
+      <div class="cab"><span class="n">30</span><div><h3>/trineo</h3><p>Un paseo en trineo de caballos por la nieve.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Put this family on a horse-drawn sleigh ride through a snowy forest at dusk: everyone wrapped in plaid blankets on a red wooden sleigh, two white horses with jingle bells in front, lanterns glowing, snow falling. Keep every face, hairstyle and smile exactly the same. A real, cinematic photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/patinaje patinando en una pista al aire libre de noche. /iceskating">
+      <div class="cab"><span class="n">31</span><div><h3>/patinaje</h3><p>Patinando en una pista al aire libre de noche.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Put this family ice skating together on an outdoor rink at night, holding hands in a row, a giant lit Christmas tree and strings of lights behind them, light snow falling. Same faces, hair and smiles as the photo, everyone in winter coats, hats and scarves. A real photo with warm, blurry lights behind them, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/mercadillo paseando por un mercadillo navideño europeo. /christmasmarket">
+      <div class="cab"><span class="n">32</span><div><h3>/mercadillo</h3><p>Paseando por un mercadillo navideño europeo.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Put the people in this photo at a European Christmas market at night, holding steaming mugs of hot cocoa between wooden stalls with twinkling lights, gingerbread hearts and a lit carousel behind them. Keep every face exactly the same, everyone in warm coats and scarves. A real, candid photo with glowing lights in the background, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/cenadenavidad un brindis en la mesa de la cena de navidad. /christmasdinner">
+      <div class="cab"><span class="n">33</span><div><h3>/cenadenavidad</h3><p>Un brindis en la mesa de la cena de Navidad.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Put these people around a festive Christmas dinner table, raising their glasses in a toast, a golden roast turkey, candles, Christmas crackers and a pine centerpiece on the table and the tree glowing behind them. Keep every face and smile exactly the same, everyone dressed up for the holidays. A real, warm photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/hornearjuntos haciendo galletas de navidad juntos. /bakingtogether">
+      <div class="cab"><span class="n">34</span><div><h3>/hornearjuntos</h3><p>Haciendo galletas de Navidad juntos.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Put this family in a cozy kitchen baking Christmas cookies together, everyone in aprons with a little flour on their faces, trays of gingerbread men and sprinkle-covered sugar cookies on the counter, warm light and a small tree in the corner. Keep every face exactly the same. A real, candid photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/nochedepeli noche de peli navideña bajo la misma manta. /movienight">
+      <div class="cab"><span class="n">35</span><div><h3>/nochedepeli</h3><p>Noche de peli navideña bajo la misma manta.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Put these people on a sofa under one big fuzzy blanket for a Christmas movie night, popcorn and mugs of cocoa in their hands, their faces lit by the glow of the TV and the tree lights in a dark room. Keep every face and expression exactly the same. A real, cozy photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/decorarelárbol decorando el árbol juntos. /trimthetree">
+      <div class="cab"><span class="n">36</span><div><h3>/decorarelárbol</h3><p>Decorando el árbol juntos.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Put these people in a living room decorating a big Christmas tree together, one of them reaching up to put the star on top, the others hanging ornaments and tinsel, boxes of decorations open on the floor. Keep every face exactly the same. A real, candid family photo in warm light, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/reunión junta a todos los de varias fotos en una sola. /familyreunion">
+      <div class="cab"><span class="n">37</span><div><h3>/reunión</h3><p>Junta a todos los de varias fotos en una sola.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>I&#x27;m attaching photos of different people. Put everyone from all of them into one Christmas family photo, standing together in front of a big decorated tree in a warm living room, arms around each other. Keep every person&#x27;s face, hair and features exactly the same as in their photo, everyone at a natural size. A real group photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/villancicos cantando villancicos en una calle nevada. /caroling">
+      <div class="cab"><span class="n">38</span><div><h3>/villancicos</h3><p>Cantando villancicos en una calle nevada.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Put this family out caroling on a snowy street at night, standing at a neighbor&#x27;s lit front door, holding songbooks and a lantern, mouths open mid-song, wreaths and lights on the houses behind them. Keep every face exactly the same, everyone in scarves and winter hats. A real, joyful photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article></div>
+  </section>
+  <section class="bloque" id="s1">
+    <span class="etiqueta">10 códigos</span>
+    <h2>Niños y bebés</h2>
+    <div class="codigos">
+    <article class="cod" data-q="/primeranavidad la foto de la primera navidad del bebé. /babysfirst">
+      <div class="cab"><span class="n">39</span><div><h3>/primeranavidad</h3><p>La foto de la primera Navidad del bebé.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Turn this into a Baby&#x27;s First Christmas photo: the same baby, face exactly the same, lying on a soft white faux-fur blanket in a tiny red Santa suit and hat, surrounded by red and gold ornaments and pine sprigs, shot from above. Small white lettering at the top: &#x27;Baby&#x27;s First Christmas 2026&#x27;. Soft, bright light, a real photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/consanta sentado en las rodillas de santa. /santaslap">
+      <div class="cab"><span class="n">40</span><div><h3>/conSanta</h3><p>Sentado en las rodillas de Santa.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Put the child in this photo on Santa&#x27;s lap in his big red velvet chair, Santa with a real white beard and a kind smile, a decorated tree and wrapped presents behind them. Keep the child&#x27;s face exactly the same, looking up at Santa in wonder. A real, warm photo, like the classic visit to Santa, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/cartaasanta escribiendo la carta a santa junto al fuego. /lettertosanta">
+      <div class="cab"><span class="n">41</span><div><h3>/cartaaSanta</h3><p>Escribiendo la carta a Santa junto al fuego.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Put the child in this photo at a wooden table by the fireplace, writing a letter to Santa with a red crayon, tongue out in concentration, an envelope addressed &#x27;Santa Claus, North Pole&#x27; beside them, a mug of cocoa and the tree glowing behind. Keep the child&#x27;s face exactly the same. A real, cozy photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/paseoenreno montando un reno por la nieve. /reindeerride">
+      <div class="cab"><span class="n">42</span><div><h3>/paseoenreno</h3><p>Montando un reno por la nieve.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Put the child in this photo riding on the back of a friendly reindeer through a snowy forest, holding on to its fur, a red scarf blowing in the wind, snow falling and the North Pole&#x27;s lights twinkling in the distance. Keep the child&#x27;s face exactly the same, laughing. A magical but real-looking photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/cascanueces en el escenario de el cascanueces. /nutcracker">
+      <div class="cab"><span class="n">43</span><div><h3>/cascanueces</h3><p>En el escenario de El Cascanueces.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Put the child in this photo on stage in The Nutcracker ballet, in a beautiful costume, mid-pose under a soft spotlight, with a giant glowing Christmas tree, wrapped presents and falling paper snow on the stage behind them. Keep the child&#x27;s face exactly the same. A real performance photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/trineoenlanieve bajando una colina nevada en trineo. /sledding">
+      <div class="cab"><span class="n">44</span><div><h3>/trineoenlanieve</h3><p>Bajando una colina nevada en trineo.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Put the child in this photo flying down a snowy hill on a red wooden sled, arms up, snow spraying from the runners, rosy cheeks and a big grin, pine trees and houses with Christmas lights in the background. Keep the child&#x27;s face exactly the same. A real action photo, sharp and bright, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/galletasparasanta dejando leche y galletas para santa. /cookiesforsanta">
+      <div class="cab"><span class="n">45</span><div><h3>/galletasparaSanta</h3><p>Dejando leche y galletas para Santa.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Put the child in this photo in pajamas, carefully setting a plate of cookies and a glass of milk on a little table by the fireplace on Christmas Eve, a carrot for the reindeer beside it, stockings hung and the tree glowing. Keep the child&#x27;s face exactly the same. A real, warm photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/cuento la portada de un cuento de navidad. /storybookcover">
+      <div class="cab"><span class="n">46</span><div><h3>/cuento</h3><p>La portada de un cuento de Navidad.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Turn the child in this photo into the hero of a Christmas picture book cover: a soft, painted illustration of them in a snowy village at night, holding a lantern, with the title &#x27;[CHILD&#x27;S NAME] and the Christmas Star&#x27; in big friendly lettering at the top. Keep their face recognizable. Vertical, like a real book cover.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/ángeldenieve haciendo un ángel en la nieve, visto desde arriba. /snowangel">
+      <div class="cab"><span class="n">47</span><div><h3>/ángeldenieve</h3><p>Haciendo un ángel en la nieve, visto desde arriba.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Show the child in this photo lying in fresh snow making a snow angel, seen from straight above, arms and legs spread, snowflakes on their hat and eyelashes, the angel shape clear around them and a few red ornaments scattered in the snow. Keep the child&#x27;s face exactly the same, laughing. A real photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/dibujoreal el dibujo navideño de tu hijo convertido en foto real. /drawingtolife">
+      <div class="cab"><span class="n">48</span><div><h3>/dibujoreal</h3><p>El dibujo navideño de tu hijo convertido en foto real.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Turn this child&#x27;s Christmas drawing into a real photo. Keep everything they drew, with the same shapes, colors, number of things and where they are, even the funny proportions, but make it all real: real fur, snow, lights, wrapping paper and faces, in a real setting. It should look exactly like their drawing came to life. Vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article></div>
+  </section>
+  <section class="bloque" id="s2">
+    <span class="etiqueta">10 códigos</span>
+    <h2>Mascotas</h2>
+    <div class="codigos">
+    <article class="cod" data-q="/mascotasanta tu mascota vestida de santa. /santapaws">
+      <div class="cab"><span class="n">49</span><div><h3>/mascotaSanta</h3><p>Tu mascota vestida de Santa.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Turn this pet into Santa Paws: the same pet, with its exact breed, fur color, markings and face, wearing a little red Santa suit with white fur trim and a Santa hat, sitting on a red velvet chair next to a decorated tree with presents around it. A real, sharp pet photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/mascotareno tu mascota como uno de los renos de santa. /petreindeer">
+      <div class="cab"><span class="n">50</span><div><h3>/mascotareno</h3><p>Tu mascota como uno de los renos de Santa.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Turn this pet into one of Santa&#x27;s reindeer: the same pet with its exact fur, markings and face, wearing soft brown antlers and a red harness with gold jingle bells, standing proudly in the snow at the front of Santa&#x27;s sleigh at night. A magical but real-looking photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/calcetín asomando de un calcetín navideño. /petstocking">
+      <div class="cab"><span class="n">51</span><div><h3>/calcetín</h3><p>Asomando de un calcetín navideño.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Show this pet peeking out of a giant red knit Christmas stocking hung on the mantel, only its head and front paws out, with the same exact breed, fur and face as the photo, a candy cane and little toys sticking out beside it, the fireplace and tree lights glowing. A real, adorable photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/desastreenelárbol pillada destrozando el árbol de navidad. /treechaos">
+      <div class="cab"><span class="n">52</span><div><h3>/desastreenelárbol</h3><p>Pillada destrozando el árbol de Navidad.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Show this pet caught mid-leap into the Christmas tree, ornaments flying, tinsel tangled around its paws, the tree tipping over, with the same exact breed, fur, markings and face as the photo and a guilty look. A real, funny photo with a little motion blur, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/cajaregalo sentada en una caja de regalo con lazo. /presentbox">
+      <div class="cab"><span class="n">53</span><div><h3>/cajaregalo</h3><p>Sentada en una caja de regalo con lazo.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Show this pet sitting inside an open Christmas gift box lined with tissue paper, a big red bow on its head and a gift tag that says &#x27;Best Present Ever&#x27;, with the same exact breed, fur, markings and face as the photo, wrapping paper and the tree&#x27;s lights behind it. A real photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/ladrondegalletas pillada robando las galletas de santa. /cookiethief">
+      <div class="cab"><span class="n">54</span><div><h3>/ladrondegalletas</h3><p>Pillada robando las galletas de Santa.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Show this pet caught red-handed on Christmas Eve by the fireplace with a cookie in its mouth, the plate of cookies for Santa half empty and the glass of milk knocked over, with the same exact breed, fur, markings and face as the photo and a not-sorry look. A real, funny photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/mascotacalentita acurrucada junto al fuego con un jersey. /cozypet">
+      <div class="cab"><span class="n">55</span><div><h3>/mascotacalentita</h3><p>Acurrucada junto al fuego con un jersey.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Show this pet curled up on a plaid blanket in front of a crackling fireplace, wearing a tiny cream knit sweater, with the same exact breed, fur, markings and face as the photo, eyes half closed, stockings and tree lights softly blurred behind it. A real, cozy photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/peluche tu mascota como peluche bajo el árbol. /petplush">
+      <div class="cab"><span class="n">56</span><div><h3>/peluche</h3><p>Tu mascota como peluche bajo el árbol.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Turn this pet into a soft handmade plush toy sitting under the Christmas tree with a gift tag around its neck: its exact fur colors, markings and face shape in soft fabric with little embroidered details, among wrapped presents. A real product photo of the plush, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/mascotatraviesa con un cartel confesando que está en la lista de los traviesos. /naughtypet">
+      <div class="cab"><span class="n">57</span><div><h3>/mascotatraviesa</h3><p>Con un cartel confesando que está en la lista de los traviesos.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Show this pet sitting next to the Christmas tree with a handwritten cardboard sign around its neck that says &#x27;I ate the tinsel and I&#x27;m on the naughty list&#x27;, with the same exact breed, fur, markings and face as the photo and a guilty look. A real, funny photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/mascotareal un retrato real al óleo, de navidad. /royalpet">
+      <div class="cab"><span class="n">58</span><div><h3>/mascotareal</h3><p>Un retrato real al óleo, de Navidad.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Turn this pet into a royal Christmas oil portrait: the same pet with its exact breed, fur, markings and face, wearing a red velvet cape with white fur trim and a small gold crown, seated on a velvet cushion with holly and candlelight around it. A classic oil painting in a gold frame, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article></div>
+  </section>
+  <section class="bloque" id="s3">
+    <span class="etiqueta">7 códigos</span>
+    <h2>En pareja y con amigos</h2>
+    <div class="codigos">
+    <article class="cod" data-q="/muérdago un beso bajo el muérdago. /mistletoe">
+      <div class="cab"><span class="n">59</span><div><h3>/muérdago</h3><p>Un beso bajo el muérdago.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Show the two people in this photo kissing under a sprig of mistletoe hanging in a doorway at a cozy Christmas party, warm lights and a blurred tree behind them. Keep both faces exactly the same. A real, candid, romantic photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/pedida una pedida de mano frente a un árbol gigante. /proposal">
+      <div class="cab"><span class="n">60</span><div><h3>/pedida</h3><p>Una pedida de mano frente a un árbol gigante.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Show the two people in this photo in a snowy city square at night, one down on one knee holding up a ring, the other with hands over their mouth in surprise, a giant lit Christmas tree and twinkling lights behind them. Keep both faces exactly the same. A real, cinematic photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/nuestraprimera una foto de «nuestra primera navidad». /ourfirstchristmas">
+      <div class="cab"><span class="n">61</span><div><h3>/nuestraprimera</h3><p>Una foto de «Nuestra primera Navidad».</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Show the two people in this photo sitting in front of their Christmas tree, holding a hand-painted wooden sign that says &#x27;Our First Christmas 2026&#x27;, smiling at each other, mugs of cocoa nearby and the tree glowing. Keep both faces exactly the same. A real, warm photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/bailelento bailando lento junto a las luces del árbol. /slowdance">
+      <div class="cab"><span class="n">62</span><div><h3>/bailelento</h3><p>Bailando lento junto a las luces del árbol.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Show the two people in this photo slow dancing in socks in a dark living room lit only by the Christmas tree and a few candles, foreheads together, a record player in the corner. Keep both faces exactly the same. A real, romantic photo with soft, glowing light, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/cita una cita en una cafetería navideña. /christmasdate">
+      <div class="cab"><span class="n">63</span><div><h3>/cita</h3><p>Una cita en una cafetería navideña.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Show the two people in this photo on a Christmas date in a cozy cafe, at a small table by a frosted window, holding peppermint mochas with whipped cream, garland and fairy lights around them, snow falling outside. Keep both faces exactly the same. A real, candid photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/fotomatón una tira de fotomatón navideño. /photobooth">
+      <div class="cab"><span class="n">64</span><div><h3>/fotomatón</h3><p>Una tira de fotomatón navideño.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Turn this into a Christmas photo booth strip: four frames stacked vertically, the same people in Santa hats, reindeer antlers and tinsel boas, making a different silly face in each frame, in front of a red backdrop with gold confetti. Keep every face recognizable. A printed strip with white borders.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/jacuzzi en un jacuzzi en la nieve con gorros de santa. /hottub">
+      <div class="cab"><span class="n">65</span><div><h3>/jacuzzi</h3><p>En un jacuzzi en la nieve con gorros de Santa.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Show the people in this photo in a steaming hot tub outside in the snow at night, wearing Santa hats and holding up mugs of cocoa, snow falling and pine trees strung with lights around them. Keep every face exactly the same, laughing. A real, fun photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article></div>
+  </section>
+  <section class="bloque" id="s4">
+    <span class="etiqueta">7 códigos</span>
+    <h2>Santa y el Polo Norte</h2>
+    <div class="codigos">
+    <article class="cod" data-q="/soysanta te convierte en santa claus. /santame">
+      <div class="cab"><span class="n">66</span><div><h3>/soySanta</h3><p>Te convierte en Santa Claus.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Turn the person in this photo into Santa Claus. Keep their face exactly the same, unmistakably them, now with a full fluffy white beard and mustache, rosy cheeks and a classic red suit with white fur trim, a black belt and a Santa hat, sitting in a big red armchair by a roaring fire at the North Pole with a sack of toys. A real photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/señoraclaus te convierte en la señora claus. /mrsclaus">
+      <div class="cab"><span class="n">67</span><div><h3>/señoraClaus</h3><p>Te convierte en la señora Claus.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Turn the person in this photo into Mrs. Claus. Keep their face exactly the same, now with soft silver hair, small round glasses, a red velvet dress with white fur trim and a frilly apron, pulling a tray of cookies out of the oven in a cozy North Pole kitchen with candy canes and lights. A real photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/selfieentrineo un selfie montado en el trineo de santa. /sleighselfie">
+      <div class="cab"><span class="n">68</span><div><h3>/selfieentrineo</h3><p>Un selfie montado en el trineo de Santa.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Make a selfie of the person in this photo riding next to Santa in his sleigh, flying over a snowy town at night, Santa laughing and waving at the camera, the reindeer and the moon ahead of them and presents piled behind. Keep their face exactly the same. A real phone-camera selfie, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/establo dando de comer a los renos en el polo norte. /reindeerstable">
+      <div class="cab"><span class="n">69</span><div><h3>/establo</h3><p>Dando de comer a los renos en el Polo Norte.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Put the person in this photo inside Santa&#x27;s reindeer stables at the North Pole, feeding a carrot to a reindeer, name plaques over each stall, hay, lanterns and snow drifting in through the open doors. Keep their face exactly the same, smiling. A real, warm photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/videollamada una videollamada con santa. /santacall">
+      <div class="cab"><span class="n">70</span><div><h3>/videollamada</h3><p>Una videollamada con Santa.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Make a phone screen showing a video call with Santa: Santa fills the screen, waving and laughing from his workshop, and the person in this photo is in the small window in the corner, with their face exactly the same and an amazed look. A realistic phone screenshot of a video call, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/aurora bajo la aurora boreal en el polo norte. /northernlights">
+      <div class="cab"><span class="n">71</span><div><h3>/aurora</h3><p>Bajo la aurora boreal en el Polo Norte.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Put the person in this photo at the North Pole at night under green and purple northern lights, standing in the snow in a red parka with a fur hood, Santa&#x27;s glowing village and a reindeer far behind them. Keep their face exactly the same, looking up in awe. A real, breathtaking photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/noticias informando en directo desde el polo norte. /northpolenews">
+      <div class="cab"><span class="n">72</span><div><h3>/noticias</h3><p>Informando en directo desde el Polo Norte.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Turn the person in this photo into a TV news reporter live from the North Pole, holding a microphone in a snowstorm, Santa&#x27;s sleigh taking off behind them, with a news banner across the bottom that says &#x27;BREAKING: SANTA HAS LEFT THE NORTH POLE&#x27;. Keep their face exactly the same. A real TV news frame, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article></div>
+  </section>
+  <section class="bloque" id="s5">
+    <span class="etiqueta">7 códigos</span>
+    <h2>Nieve e invierno</h2>
+    <div class="codigos">
+    <article class="cod" data-q="/bolasdenieve en plena guerra de bolas de nieve. /snowballfight">
+      <div class="cab"><span class="n">73</span><div><h3>/bolasdenieve</h3><p>En plena guerra de bolas de nieve.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Show the people in this photo in the middle of a snowball fight, one of them winding up to throw, a snowball bursting into powder, everyone laughing, in a snowy park with lights on the trees. Keep every face exactly the same. A real action photo, sharp, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/muñecodenieve haciendo un muñeco de nieve más alto que tú. /buildasnowman">
+      <div class="cab"><span class="n">74</span><div><h3>/muñecodenieve</h3><p>Haciendo un muñeco de nieve más alto que tú.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Show the people in this photo building a big snowman together, adding the last touches (a carrot nose, a red scarf and a top hat), the snowman taller than them, snow falling and houses with Christmas lights behind them. Keep every face exactly the same. A real, happy photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/chalet en un chalet de montaña después de esquiar. /apresski">
+      <div class="cab"><span class="n">75</span><div><h3>/chalet</h3><p>En un chalet de montaña después de esquiar.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Put the people in this photo on the deck of a wooden mountain chalet after a day of skiing, in ski jackets and knit hats, holding mugs of cocoa, skis in the snow beside them, snowy peaks and a lit Christmas tree behind them at sunset. Keep every face exactly the same. A real photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/reinadelhielo te convierte en realeza del invierno. /icequeen">
+      <div class="cab"><span class="n">76</span><div><h3>/reinadelhielo</h3><p>Te convierte en realeza del invierno.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Turn the person in this photo into winter royalty: a gown or long coat of shimmering frost-white fabric with ice crystals, a delicate crown of ice and frost in their hair, standing in a glowing ice palace with snow drifting down. Keep their face exactly the same. A real, magical portrait, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/trineodeperros un paseo en trineo de perros por la nieve. /dogsled">
+      <div class="cab"><span class="n">77</span><div><h3>/trineodeperros</h3><p>Un paseo en trineo de perros por la nieve.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Put the person in this photo on a dog sled racing through a snowy pine forest, bundled in a fur-lined coat, a team of huskies running ahead, snow spraying, a lantern on the sled and a pink winter sunset. Keep their face exactly the same, laughing. A real action photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/primeranieve un retrato con la primera nevada. /firstsnow">
+      <div class="cab"><span class="n">78</span><div><h3>/primeranieve</h3><p>Un retrato con la primera nevada.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Make a winter portrait of the person in this photo in the first snow of Christmas: big soft snowflakes falling and caught in their hair and eyelashes, a chunky knit scarf, rosy cheeks, warm Christmas lights blurred behind them. Keep their face exactly the same. A real close-up portrait, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/esculturadehielo tú, tallado en una escultura de hielo. /icesculpture">
+      <div class="cab"><span class="n">79</span><div><h3>/esculturadehielo</h3><p>Tú, tallado en una escultura de hielo.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Turn the person in this photo into an ice sculpture at a winter festival: a crystal-clear carved ice statue of them, face and hair recognizable in the ice, glowing with blue and white lights from below, people in winter coats admiring it at night. A real photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article></div>
+  </section>
+  <section class="bloque" id="s6">
+    <span class="etiqueta">10 códigos</span>
+    <h2>Para reírse</h2>
+    <div class="codigos">
+    <article class="cod" data-q="/suéterfeo el jersey navideño más feo del mundo. /uglysweater">
+      <div class="cab"><span class="n">80</span><div><h3>/suéterfeo</h3><p>El jersey navideño más feo del mundo.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Put the person in this photo in the ugliest Christmas sweater ever: a lumpy knit with a 3D reindeer head, pom-poms, tinsel, jingle bells and blinking lights, posing proudly at a holiday party. Keep their face exactly the same, totally serious. A real, funny photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/tazagigante tú en miniatura, dándote un baño en una taza gigante de chocolate. /cocoabath">
+      <div class="cab"><span class="n">81</span><div><h3>/tazagigante</h3><p>Tú en miniatura, dándote un baño en una taza gigante de chocolate.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Show the person in this photo tiny, relaxing in a giant mug of hot cocoa like a hot tub, leaning back on a marshmallow and holding a candy cane, whipped cream piled up beside them, steam rising, the mug on a cozy table by the tree. Keep their face exactly the same. A fun, real-looking photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/soyreno te convierte en reno. /reindeerme">
+      <div class="cab"><span class="n">82</span><div><h3>/soyreno</h3><p>Te convierte en reno.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Turn the person in this photo into a reindeer: their exact face and expression, but with brown fur, big antlers, reindeer ears and a shiny red nose, wearing a harness with jingle bells, standing in the snow next to Santa&#x27;s sleigh. Keep them completely recognizable. A funny, real-looking photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/soymuñeco te convierte en muñeco de nieve. /snowmanme">
+      <div class="cab"><span class="n">83</span><div><h3>/soymuñeco</h3><p>Te convierte en muñeco de nieve.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Turn the person in this photo into a snowman in a snowy front yard: their exact face, recognizable, made of snow on a big snowball head, with a carrot nose, coal buttons, stick arms, a top hat and a red scarf, starting to melt a little in the sun. A funny, real-looking photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/empachado dormido después de la cena de navidad. /foodcoma">
+      <div class="cab"><span class="n">84</span><div><h3>/empachado</h3><p>Dormido después de la cena de Navidad.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Show the person in this photo passed out on the sofa after Christmas dinner, belt undone, a paper crown from a Christmas cracker tilted on their head, a plate of half-eaten pie on their chest and the dog stealing leftovers. Keep their face exactly the same. A real, funny photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/montañadepapel enterrado en papel de regalo. /aftermath">
+      <div class="cab"><span class="n">85</span><div><h3>/montañadepapel</h3><p>Enterrado en papel de regalo.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Show the person in this photo buried up to the neck in a mountain of torn wrapping paper, empty boxes and ribbons on Christmas morning, only their head and one hand holding a mug sticking out, the tree behind them. Keep their face exactly the same, exhausted but happy. A real, funny photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/peli protagonistas de una peli navideña cursi. /movieposter">
+      <div class="cab"><span class="n">86</span><div><h3>/peli</h3><p>Protagonistas de una peli navideña cursi.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Turn this photo into the poster for a cheesy Christmas romantic comedy starring these people, faces exactly the same, posing in a snowy small-town square, with a made-up title like &#x27;A Very [LAST NAME] Christmas&#x27;, a tagline and movie credits at the bottom. A real movie poster, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/enredado enredado sin remedio en las luces de navidad. /tangledlights">
+      <div class="cab"><span class="n">87</span><div><h3>/enredado</h3><p>Enredado sin remedio en las luces de Navidad.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Show the person in this photo hopelessly tangled in Christmas lights on a ladder outside their house, strands wrapped around their arms and legs, one bulb blinking on their head, giving the camera a defeated look. Keep their face exactly the same. A real, funny photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/scrooge te convierte en ebenezer scrooge. /scrooge">
+      <div class="cab"><span class="n">88</span><div><h3>/Scrooge</h3><p>Te convierte en Ebenezer Scrooge.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Turn the person in this photo into Ebenezer Scrooge: their exact face, now grumpy, in a Victorian nightgown and nightcap, counting coins by a single candle in a gloomy room, a faint ghost glowing in the doorway behind them. Keep them completely recognizable. A real, cinematic photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/fotoincómoda una foto familiar incómoda de los años 90. /awkwardphoto">
+      <div class="cab"><span class="n">89</span><div><h3>/fotoincómoda</h3><p>Una foto familiar incómoda de los años 90.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Turn this into an awkward 1990s studio Christmas photo: the same people, faces exactly the same, in matching oversized Christmas sweaters, stiffly posed in front of a laser-blue backdrop with fake snow, with cheesy smiles and a soft-focus glow. A real, funny vintage photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article></div>
+  </section>
+  <section class="bloque" id="s7">
+    <span class="etiqueta">5 códigos</span>
+    <h2>Estilos de arte</h2>
+    <div class="codigos">
+    <article class="cod" data-q="/óleo un cuadro navideño clásico al óleo. /oilpainting">
+      <div class="cab"><span class="n">90</span><div><h3>/óleo</h3><p>Un cuadro navideño clásico al óleo.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Turn this photo into a classic Christmas oil painting: the same people and scene, faces recognizable, painted with rich brushstrokes in warm golden candlelight, with a decorated tree, garland and a soft glow, in an ornate gold frame hanging on a wall. Vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/acuarela una acuarela navideña suave. /watercolor">
+      <div class="cab"><span class="n">91</span><div><h3>/acuarela</h3><p>Una acuarela navideña suave.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Turn this photo into a soft Christmas watercolor painting: the same people and scene, faces recognizable, in loose washes of red, green and gold, with a little snow and holly added around the edges, on textured white paper. Light and airy, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/stopmotion tú como muñeco de un especial de tv en stop motion. /stopmotion">
+      <div class="cab"><span class="n">92</span><div><h3>/stopmotion</h3><p>Tú como muñeco de un especial de TV en stop motion.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Turn the people in this photo into handmade stop-motion puppets from an old Christmas TV special: felt and clay figures with the same hair, clothes and faces, recognizable, in a tiny felt-and-cotton-snow village with a little tree. A real photo of the miniature set, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/peli3d tú como personaje de una peli de animación 3d. /3dmovie">
+      <div class="cab"><span class="n">93</span><div><h3>/peli3D</h3><p>Tú como personaje de una peli de animación 3D.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Turn the people in this photo into characters in a 3D animated Christmas movie: big expressive eyes, soft shapes, the same hair, clothes and recognizable faces, in a cozy snowy town square with a glowing tree. A frame from the movie, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/anime una escena navideña de anime. /anime">
+      <div class="cab"><span class="n">94</span><div><h3>/anime</h3><p>Una escena navideña de anime.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Turn this photo into a hand-drawn anime scene on Christmas Eve: the same people with recognizable hair and features, in a snowy town at night with glowing shop windows and a big tree, soft painted backgrounds and gentle light. A frame from an anime movie, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article></div>
+  </section>
+  <section class="bloque" id="s8">
+    <span class="etiqueta">3 códigos</span>
+    <h2>Retro</h2>
+    <div class="codigos">
+    <article class="cod" data-q="/especialtv presentando un especial de navidad de los años 60. /tvspecial">
+      <div class="cab"><span class="n">95</span><div><h3>/especialTV</h3><p>Presentando un especial de Navidad de los años 60.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Turn the people in this photo into the hosts of a 1960s Christmas TV variety special: their exact faces, in 1960s outfits, singing on a stage with a giant tree, fake snow and a big band behind them, in soft, saturated 1960s TV color with a slight glow. A real broadcast still, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/desechable una foto de fiesta con cámara desechable de los 90. /disposable">
+      <div class="cab"><span class="n">96</span><div><h3>/desechable</h3><p>Una foto de fiesta con cámara desechable de los 90.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Turn this into a photo from a 1990s disposable camera at a Christmas party: the same people, faces exactly the same, in 1990s clothes, harsh direct flash, red-eye, a little blurry, warm grainy film, a light leak and an orange date stamp in the corner. A real snapshot, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/postal una postal vintage «saludos desde…». /greetingsfrom">
+      <div class="cab"><span class="n">97</span><div><h3>/postal</h3><p>Una postal vintage «Saludos desde…».</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Make a vintage-style postcard that says &#x27;Season&#x27;s Greetings from [YOUR TOWN]&#x27; in giant block letters, with this photo showing inside the letters, snow and holly around the edges and a red banner at the bottom. Bright retro colors with a bit of print texture. Flat and front-on, horizontal, like a real postcard.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article></div>
+  </section>
+  <section class="bloque" id="s9">
+    <span class="etiqueta">3 códigos</span>
+    <h2>Para tu casa</h2>
+    <div class="codigos">
+    <article class="cod" data-q="/planluces un diseño de luces para tu casa, con lista de la compra. /lightplan">
+      <div class="cab"><span class="n">98</span><div><h3>/planluces</h3><p>Un diseño de luces para tu casa, con lista de la compra.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Show this exact house at night with a professional Christmas light design that suits it: warm white lights on the roofline, garland and a wreath on the door, lit trees and path lights, each part labeled with a small tag. Then, under the image, list what I&#x27;d need to buy, with how many feet of lights for each part. Keep the house and angle exactly the same.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/nievedentro está nevando dentro de tu salón. /indoorsnow">
+      <div class="cab"><span class="n">99</span><div><h3>/nievedentro</h3><p>Está nevando dentro de tu salón.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Make it snow inside this room: soft snowflakes falling from the ceiling, a layer of fresh snow on the floor, sofa and shelves, little drifts in the corners, the Christmas lights glowing through it all. Keep the same room, furniture and camera angle exactly the same. A magical, real-looking photo, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article>
+    <article class="cod" data-q="/cartadesanta una carta de santa para tus hijos. /letterfromsanta">
+      <div class="cab"><span class="n">100</span><div><h3>/cartadeSanta</h3><p>Una carta de Santa para tus hijos.</p></div></div>
+      <details><summary>Ver prompt</summary><div class="copiable columna"><pre>Make a letter from Santa to the child in this photo, named [CHILD&#x27;S NAME], on cream North Pole stationery with a red-and-green border, a red wax seal and Santa&#x27;s signature, the photo pinned in the corner, and a short, warm note saying how proud Santa is of them this year. Flat and front-on, ready to print, vertical.</pre><button class="copiar" type="button">Copiar prompt</button></div></details>
+    </article></div>
+  </section>
+
+  <footer class="cierre">
+    <p><b>¿Te sirvió?</b> Guarda esta guía y sígueme en Instagram, <b>@vickcreador</b>, para más trucos de IA.</p>
+    <p>Los prompts son los originales en inglés, tal cual se compartieron, porque así funcionan mejor. Vienen de la colección gratuita de códigos de Navidad de @mavgpt. Guía independiente, sin relación con OpenAI.</p>
+  </footer>
+</main>
+<script>
+document.querySelectorAll("button.copiar").forEach((b) => {
+  const etiqueta = b.textContent;
+  b.addEventListener("click", () => {
+    const nodo = b.closest(".copiable").querySelector("pre, code");
+    const hecho = () => { b.textContent = "Copiado"; b.classList.add("ok"); setTimeout(() => { b.textContent = etiqueta; b.classList.remove("ok"); }, 1800); };
+    const seleccionar = () => { const r = document.createRange(); r.selectNodeContents(nodo); const s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = "Mantén pulsado para copiar"; };
+    try { navigator.clipboard.writeText(nodo.textContent).then(hecho, seleccionar); } catch (err) { seleccionar(); }
+  });
+});
+const caja = document.querySelector(".buscar"), vacio = document.querySelector(".vacio");
+caja.addEventListener("input", () => {
+  const q = caja.value.trim().toLowerCase(); let hay = 0;
+  document.querySelectorAll(".cod").forEach((c) => { const ok = !q || c.dataset.q.includes(q); c.style.display = ok ? "" : "none"; hay += ok; });
+  document.querySelectorAll(".bloque[id^=s], #negocio").forEach((s) => { s.style.display = [...s.querySelectorAll(".cod")].some((c) => c.style.display !== "none") ? "" : "none"; });
+  document.querySelector("#video").style.display = q ? "none" : "";
+  vacio.style.display = q && !hay ? "block" : "none";
+});
+</script>
+</body>
+</html>
